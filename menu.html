@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Menü | Sahil Kahvesi</title>
+    <link rel="stylesheet" href="css/site.css">
+    <script type="module" src="js/menuSayfasi.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html">Sahil Kahvesi</a>
+      <nav aria-label="Ana menü">
+        <a href="index.html">Ana Sayfa</a>
+        <a aria-current="page" href="menu.html">Menü</a>
+        <a href="hakkimizda.html">Hakkımızda</a>
+        <a href="iletisim.html">İletişim</a>
+      </nav>
+      <a class="cart-link" href="#cart">Sepet <span class="cart-count" data-cart-count>0</span></a>
+      <button class="theme-toggle" type="button" aria-label="Renk temasını değiştir">Temayı değiştir</button>
+    </header>
+    <main class="page-content">
+      <p class="eyebrow">Taze ve mevsimlik</p>
+      <h1>Menümüz</h1>
+      <div class="menu-layout">
+        <section class="menu-catalog" aria-label="Yiyecek ve içecek menüsü">
+          <div class="menu-filters">
+            <label>
+              Menüde ara
+              <input id="menu-search" type="search" placeholder="Örn. latte" autocomplete="off">
+            </label>
+            <label>
+              Kategori
+              <select id="category-filter">
+                <option value="all">Tüm kategoriler</option>
+                <option value="kahve">Kahveler</option>
+                <option value="icecek">Soğuk içecekler</option>
+                <option value="yiyecek">Yiyecekler</option>
+              </select>
+            </label>
+            <label class="checkbox-filter">
+              <input id="vegetarian-filter" type="checkbox">
+              Vejetaryen seçenekler
+            </label>
+          </div>
+          <p class="results-count" id="results-count" aria-live="polite"></p>
+          <div class="product-grid" id="product-grid"></div>
+        </section>
+        <aside class="cart-panel" id="cart" aria-labelledby="cart-heading">
+          <h2 id="cart-heading">Sepetiniz</h2>
+          <div id="cart-items" aria-live="polite"></div>
+          <p class="cart-total">Toplam <strong id="cart-total">0 TL</strong></p>
+          <p class="form-message" id="menu-message" role="status" aria-live="polite"></p>
+        </aside>
+      </div>
+    </main>
+    <footer class="site-footer"><p>&copy; <span data-current-year></span> Sahil Kahvesi</p></footer>
+  </body>
+</html>

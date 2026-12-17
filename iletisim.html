@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>İletişim | Sahil Kahvesi</title>
+    <link rel="stylesheet" href="css/site.css">
+    <script type="module" src="js/iletisimSayfasi.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html">Sahil Kahvesi</a>
+      <nav aria-label="Ana menü">
+        <a href="index.html">Ana Sayfa</a>
+        <a href="menu.html">Menü</a>
+        <a href="hakkimizda.html">Hakkımızda</a>
+        <a aria-current="page" href="iletisim.html">İletişim</a>
+      </nav>
+      <a class="cart-link" href="menu.html#cart">Sepet <span class="cart-count" data-cart-count>0</span></a>
+      <button class="theme-toggle" type="button" aria-label="Renk temasını değiştir">Temayı değiştir</button>
+    </header>
+    <main class="page-content">
+      <p class="eyebrow">Bize ulaşın</p>
+      <h1>İletişim ve rezervasyon</h1>
+      <div class="contact-layout">
+        <section aria-labelledby="reservation-heading">
+          <h2 id="reservation-heading">Masa ayırtın</h2>
+          <p>Rezervasyon talebinizi bırakın; kayıt bu tarayıcıda saklanır.</p>
+          <form id="reservation-form" class="reservation-form">
+            <label>
+              Adınız soyadınız
+              <input name="name" type="text" autocomplete="name" minlength="2" maxlength="80" required>
+            </label>
+            <label>
+              E-posta
+              <input name="email" type="email" autocomplete="email" required>
+            </label>
+            <label>
+              Telefon (isteğe bağlı)
+              <input name="phone" type="tel" autocomplete="tel" maxlength="20">
+            </label>
+            <label>
+              Tarih
+              <input name="date" type="date" required>
+            </label>
+            <label>
+              Saat
+              <input name="time" type="time" min="09:00" max="22:00" required>
+            </label>
+            <label>
+              Kişi sayısı
+              <input name="guests" type="number" min="1" max="12" value="2" required>
+            </label>
+            <label class="form-wide">
+              Not (isteğe bağlı)
+              <textarea name="note" rows="3" maxlength="300"></textarea>
+            </label>
+            <button type="submit">Rezervasyon talebi oluştur</button>
+            <p class="form-message form-wide" id="reservation-message" role="status" aria-live="polite"></p>
+          </form>
+        </section>
+        <section class="reservation-list" aria-labelledby="saved-reservations-heading">
+          <h2 id="saved-reservations-heading">Rezervasyonlarınız</h2>
+          <div id="reservation-list" aria-live="polite"></div>
+        </section>
+      </div>
+    </main>
+    <footer class="site-footer"><p>&copy; <span data-current-year></span> Sahil Kahvesi</p></footer>
+  </body>
+</html>
